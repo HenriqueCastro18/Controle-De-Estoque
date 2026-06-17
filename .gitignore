@@ -1,0 +1,23 @@
+# Maven build output
+target/
+dependency-reduced-pom.xml
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Local tool config (not part of the project)
+.claude/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Heads up: data/products.json IS committed on purpose. It works as the demo seed so the
+# app already has data right after you clone it. The app rewrites this file while it runs,
+# so seeing it change is expected. In a real product I'd ignore the live file and ship only
+# an example one (data/products.example.json).

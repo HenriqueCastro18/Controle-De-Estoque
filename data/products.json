@@ -1,0 +1,211 @@
+[ {
+  "sku" : "BEB-COCA-2L",
+  "name" : "Coca-Cola",
+  "brand" : "Coca-Cola",
+  "size" : "2L",
+  "price" : 9.99,
+  "quantity" : 40
+}, {
+  "sku" : "BEB-GUARANA-2L",
+  "name" : "Guarana Antarctica",
+  "brand" : "Antarctica",
+  "size" : "2L",
+  "price" : 8.49,
+  "quantity" : 30
+}, {
+  "sku" : "BEB-AGUA-500",
+  "name" : "Agua Mineral",
+  "brand" : "Crystal",
+  "size" : "500ml",
+  "price" : 2.50,
+  "quantity" : 100
+}, {
+  "sku" : "BEB-SUCO-1L",
+  "name" : "Suco de Laranja",
+  "brand" : "Del Valle",
+  "size" : "1L",
+  "price" : 7.90,
+  "quantity" : 25
+}, {
+  "sku" : "BEB-CERV-350",
+  "name" : "Cerveja Pilsen Lata",
+  "brand" : "Skol",
+  "size" : "350ml",
+  "price" : 3.49,
+  "quantity" : 120
+}, {
+  "sku" : "BEB-CAFE-500",
+  "name" : "Cafe Torrado e Moido",
+  "brand" : "Pilao",
+  "size" : "500g",
+  "price" : 15.90,
+  "quantity" : 35
+}, {
+  "sku" : "LAT-LEITE-1L",
+  "name" : "Leite Integral",
+  "brand" : "Itambe",
+  "size" : "1L",
+  "price" : 4.99,
+  "quantity" : 60
+}, {
+  "sku" : "LAT-QUEIJO-400",
+  "name" : "Queijo Mussarela",
+  "brand" : "Tirolez",
+  "size" : "400g",
+  "price" : 18.90,
+  "quantity" : 20
+}, {
+  "sku" : "LAT-MANT-200",
+  "name" : "Manteiga com Sal",
+  "brand" : "Aviacao",
+  "size" : "200g",
+  "price" : 12.50,
+  "quantity" : 4
+}, {
+  "sku" : "LAT-IOG-170",
+  "name" : "Iogurte Natural",
+  "brand" : "Danone",
+  "size" : "170g",
+  "price" : 2.99,
+  "quantity" : 50
+}, {
+  "sku" : "LAT-REQ-200",
+  "name" : "Requeijao Cremoso",
+  "brand" : "Catupiry",
+  "size" : "200g",
+  "price" : 8.90,
+  "quantity" : 18
+}, {
+  "sku" : "MERC-ARROZ-5KG",
+  "name" : "Arroz Branco Tipo 1",
+  "brand" : "Tio Joao",
+  "size" : "5kg",
+  "price" : 27.90,
+  "quantity" : 40
+}, {
+  "sku" : "MERC-FEIJAO-1KG",
+  "name" : "Feijao Carioca",
+  "brand" : "Camil",
+  "size" : "1kg",
+  "price" : 8.99,
+  "quantity" : 45
+}, {
+  "sku" : "MERC-ACUCAR-1KG",
+  "name" : "Acucar Refinado",
+  "brand" : "Uniao",
+  "size" : "1kg",
+  "price" : 4.49,
+  "quantity" : 50
+}, {
+  "sku" : "MERC-OLEO-900",
+  "name" : "Oleo de Soja",
+  "brand" : "Liza",
+  "size" : "900ml",
+  "price" : 7.99,
+  "quantity" : 38
+}, {
+  "sku" : "MERC-MACARR-500",
+  "name" : "Macarrao Espaguete",
+  "brand" : "Renata",
+  "size" : "500g",
+  "price" : 4.29,
+  "quantity" : 55
+}, {
+  "sku" : "MERC-SAL-1KG",
+  "name" : "Sal Refinado",
+  "brand" : "Cisne",
+  "size" : "1kg",
+  "price" : 2.19,
+  "quantity" : 30
+}, {
+  "sku" : "MERC-FARINHA-1KG",
+  "name" : "Farinha de Trigo",
+  "brand" : "Dona Benta",
+  "size" : "1kg",
+  "price" : 5.49,
+  "quantity" : 28
+}, {
+  "sku" : "MERC-MOLHO-340",
+  "name" : "Molho de Tomate",
+  "brand" : "Pomarola",
+  "size" : "340g",
+  "price" : 3.79,
+  "quantity" : 42
+}, {
+  "sku" : "MERC-BISC-200",
+  "name" : "Biscoito Recheado",
+  "brand" : "Trakinas",
+  "size" : "200g",
+  "price" : 3.29,
+  "quantity" : 60
+}, {
+  "sku" : "HIG-SABON-90",
+  "name" : "Sabonete",
+  "brand" : "Dove",
+  "size" : "90g",
+  "price" : 3.49,
+  "quantity" : 70
+}, {
+  "sku" : "HIG-PASTA-90",
+  "name" : "Creme Dental",
+  "brand" : "Colgate",
+  "size" : "90g",
+  "price" : 4.99,
+  "quantity" : 65
+}, {
+  "sku" : "HIG-PAPEL-12",
+  "name" : "Papel Higienico 12un",
+  "brand" : "Neve",
+  "size" : "12un",
+  "price" : 19.90,
+  "quantity" : 25
+}, {
+  "sku" : "HIG-SHAMP-350",
+  "name" : "Shampoo",
+  "brand" : "Seda",
+  "size" : "350ml",
+  "price" : 11.90,
+  "quantity" : 22
+}, {
+  "sku" : "LIMP-DETER-500",
+  "name" : "Detergente Liquido",
+  "brand" : "Ype",
+  "size" : "500ml",
+  "price" : 2.49,
+  "quantity" : 80
+}, {
+  "sku" : "LIMP-SABAO-1KG",
+  "name" : "Sabao em Po",
+  "brand" : "Omo",
+  "size" : "1kg",
+  "price" : 16.90,
+  "quantity" : 30
+}, {
+  "sku" : "LIMP-AGUA-2L",
+  "name" : "Agua Sanitaria",
+  "brand" : "Qboa",
+  "size" : "2L",
+  "price" : 6.49,
+  "quantity" : 35
+}, {
+  "sku" : "LIMP-AMAC-2L",
+  "name" : "Amaciante de Roupas",
+  "brand" : "Comfort",
+  "size" : "2L",
+  "price" : 12.90,
+  "quantity" : 5
+}, {
+  "sku" : "HORT-BANANA-1KG",
+  "name" : "Banana Prata",
+  "brand" : "Hortifruti",
+  "size" : "1kg",
+  "price" : 5.99,
+  "quantity" : 40
+}, {
+  "sku" : "PAD-PAOFORMA-500",
+  "name" : "Pao de Forma",
+  "brand" : "Pullman",
+  "size" : "500g",
+  "price" : 8.49,
+  "quantity" : 3
+} ]
